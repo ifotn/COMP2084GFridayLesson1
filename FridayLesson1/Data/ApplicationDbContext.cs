@@ -1,4 +1,5 @@
-﻿using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
+﻿using FridayLesson1.Models;
+using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore;
 
 namespace FridayLesson1.Data
@@ -9,5 +10,8 @@ namespace FridayLesson1.Data
             : base(options)
         {
         }
+
+        public DbSet<Position> Positions { get; set; }
+        public DbSet<Player> Players { get; set; }
     }
 }
